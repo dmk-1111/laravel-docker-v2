@@ -1,2 +1,5 @@
 # Accessing inside the MySQL container:
 => docker compose exec db mysql -u root -p
+
+# Export DB by command:
+=> docker exec opend-admin-db-1 mysqldump -u myuser -pmypassword --no-tablespaces mydb > admin_db_backup.sql
