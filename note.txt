@@ -1,0 +1,2 @@
+# Accessing inside the MySQL container:
+=> docker compose exec db mysql -u root -p
